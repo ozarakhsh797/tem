@@ -13,7 +13,7 @@
 
 ## Сборка APK
 
-Откройте эту папку в Android Studio и установите Android SDK Platform 36 и NDK 27.3.13750724. Нужен JDK 21. Затем выполните:
+Откройте эту папку в Android Studio и установите Android SDK Platform 36.1 и NDK 27.3.13750724. Нужен JDK 21. Затем выполните:
 
 ```sh
 ./gradlew :app_pojavlauncher:assembleDebug
